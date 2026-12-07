@@ -1,14 +1,23 @@
+
 services:
   chromium:
     image: lscr.io/linuxserver/chromium:latest
     container_name: chromium
-    environment:
-      PUID: 1000
-      PGID: 1000
-      TZ: America/New_York
-    volumes:
-      - ./chromium-config:/config
-    ports:
-      - "3001:3001"
-    shm_size: "1gb"
     restart: unless-stopped
+
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/New_York
+      - CUSTOM_USER=${CHROMIUM_USER}
+      - PASSWORD=${CHROMIUM_PASSWORD}
+
+    volumes:
+      - ./chromium-config-backup:/config
+      - /home/codespace/CloudSteam:/config/CloudSteam:rshared
+
+    ports:
+      - "3000:3000"
+      - "3001:3001"
+
+    shm_size: "1gb"
