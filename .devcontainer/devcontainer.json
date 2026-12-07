@@ -10,5 +10,5 @@
       "visibility": "private"
     }
   },
-  "postStartCommand": "docker compose up -d && (env -u GH_TOKEN -u GITHUB_TOKEN gh codespace ports visibility 3000:public 3001:private -c ideal-eureka-v6g94vwg975jhpr77 || true)"
+  "postStartCommand": "docker compose up -d && for attempt in $(seq 1 12); do if env -u GH_TOKEN -u GITHUB_TOKEN gh codespace ports visibility 3000:public -c ideal-eureka-v6g94vwg975jhpr77; then break; fi; sleep 5; done"
 }

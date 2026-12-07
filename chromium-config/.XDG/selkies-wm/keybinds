@@ -1,0 +1,14 @@
+A-F4	A-F4	Alt+F4	Close the window
+A-Escape	A-Escape	Alt+Esc	Send the window to the back, Send the window to the back, Send the window to the back
+A-space	A-space	Alt+Space	Window menu
+A-Tab	A-Tab	Alt+Tab	Next window
+A-S-Tab	A-S-Tab	Alt+Shift+Tab	Previous window
+W-a	W-a	Super+A	Maximize or restore the window
+W-Up	W-Up	Super+Up	Tile the window upward, or maximize it
+W-Down	W-Down	Super+Down	Tile the window downward, or restore it
+W-Left	W-Left	Super+Left	Tile the window to the left half
+W-Right	W-Right	Super+Right	Tile the window to the right half
+C-W-Left	C-W-Left	Ctrl+Super+Left	Previous desktop
+C-W-Right	C-W-Right	Ctrl+Super+Right	Next desktop
+C-S-W-Left	C-S-W-Left	Ctrl+Shift+Super+Left	Move the window to the previous desktop
+C-S-W-Right	C-S-W-Right	Ctrl+Shift+Super+Right	Move the window to the next desktop

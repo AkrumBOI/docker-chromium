@@ -1,0 +1,3 @@
+{
+  "postStartCommand": "docker compose up -d && (gh codespace ports visibility 3001:public -c ideal-eureka-v6g94vwg975jhpr77 || true)"
+}
