@@ -1,3 +1,4 @@
+
 {
   "forwardPorts": [3000, 3001],
   "portsAttributes": {
@@ -10,5 +11,5 @@
       "visibility": "private"
     }
   },
-  "postStartCommand": "docker compose up -d && for attempt in $(seq 1 12); do if env -u GH_TOKEN -u GITHUB_TOKEN gh codespace ports visibility 3000:public -c ideal-eureka-v6g94vwg975jhpr77; then break; fi; sleep 5; done"
+  "postStartCommand": "docker compose up -d && if [ -n \"$GH_PORT_TOKEN\" ]; then for attempt in $(seq 1 12); do if GH_TOKEN=\"$GH_PORT_TOKEN\" gh codespaces ports visibility 3000:public -c ideal-eureka-v6g94vwg975jhpr77; then break; fi; sleep 5; done; else echo 'GH_PORT_TOKEN secret is missing'; fi"
 }
