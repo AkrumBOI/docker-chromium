@@ -1,0 +1,14 @@
+{
+  "forwardPorts": [3000, 3001],
+  "portsAttributes": {
+    "3000": {
+      "label": "Chromium Web",
+      "visibility": "public"
+    },
+    "3001": {
+      "label": "Chromium HTTPS",
+      "visibility": "private"
+    }
+  },
+  "postStartCommand": "docker compose up -d && (env -u GH_TOKEN -u GITHUB_TOKEN gh codespace ports visibility 3000:public 3001:private -c ideal-eureka-v6g94vwg975jhpr77 || true)"
+}
