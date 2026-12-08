@@ -51,8 +51,7 @@ PY
 pkill -9 -f "rclone mount" 2>/dev/null
 sudo umount -l ~/CloudSteam 2>/dev/null
 fusermount -uz ~/CloudSteam 2>/dev/null
-mkdir -p ~/CloudSteam
-
+mkdir -p ~/CloudSteam && sudo chown $(id -u):$(id -g) ~/CloudSteam
 nohup rclone mount union_steam: ~/CloudSteam \
   --allow-other \
   --uid $(id -u) \
