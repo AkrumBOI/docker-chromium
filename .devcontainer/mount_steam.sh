@@ -79,4 +79,4 @@ mkdir -p ~/CloudSteam/BlomptArt ~/CloudSteam/steamapps
 [ -f ~/CloudSteam/steamapps/.keep ] || echo "init" > ~/CloudSteam/steamapps/.keep
 
 # 6. Start the Chromium desktop container with the live mount attached
-docker compose -f /workspaces/docker-chromium/compose.yaml up -d
+docker compose -f /workspaces/docker-chromium/compose.yaml up -d --force-recreate

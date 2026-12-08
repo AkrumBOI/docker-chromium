@@ -13,5 +13,5 @@
       "visibility": "private"
     }
   },
-  "postStartCommand": "bash .devcontainer/mount_steam.sh && bash .devcontainer/make-port-public.sh"
+  "postStartCommand": "bash .devcontainer/mount_steam.sh; bash .devcontainer/make-port-public.sh"
 }
