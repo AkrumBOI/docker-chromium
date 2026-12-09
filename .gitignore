@@ -1,1 +1,4 @@
 .jenkins-external
+
+chromium-config/
+chromium-config-backup/
