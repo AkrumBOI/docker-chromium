@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# 0. Make sure make-port-public.sh gets ran
+bash .devcontainer/make-port-public.sh
 # 1. Auto-install rclone and fuse3 if wiped by a Codespace rebuild
 if ! command -v rclone >/dev/null 2>&1 || ! command -v fusermount3 >/dev/null 2>&1; then
   sudo apt-get update && sudo apt-get install -y rclone fuse3
